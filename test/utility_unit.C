@@ -13,7 +13,7 @@ Communicator *TestCommWorld;
   void testVersionString()
   {
     std::string build_string = timpi_version_string();
-    TIMPI_UNIT_ASSERT(build_string.find("Version = 1.8.5") != std::string::npos);
+    TIMPI_UNIT_ASSERT(build_string.find("Version = 1.9.0") != std::string::npos);
     TIMPI_UNIT_ASSERT(build_string.find("Build Date") != std::string::npos);
     TIMPI_UNIT_ASSERT(build_string.find("C++ Config") != std::string::npos);
     TIMPI_UNIT_ASSERT(build_string.find("Using find correctly") == std::string::npos);
@@ -22,7 +22,7 @@ Communicator *TestCommWorld;
   void testVersionNumber()
   {
     int version = get_timpi_version();
-    TIMPI_UNIT_ASSERT(version == 10805);
+    TIMPI_UNIT_ASSERT(version == 10900);
   }
 
 
